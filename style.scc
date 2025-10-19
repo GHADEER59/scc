@@ -1,0 +1,19 @@
+header{
+  height= 200px;
+  background= pink;}
+
+  img{
+    height= 20px;
+}
+  
+
+main{
+  font-family= Arial;
+  font-color= blue;
+  height= 200px;
+}
+
+footer{
+  height= 200px;
+  color= gray;
+}
